@@ -22,6 +22,7 @@ Welcome to the SWorld-lib wiki!
      */
     public boolean deleteWorld();
 
+    /**
      * If the "name" parameter doesn't already exist as a world, this method will then create one.
      *
      * @param name - Name of the world.
